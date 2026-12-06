@@ -6,8 +6,8 @@ Reference code and derived artifacts for the paper
 This is a **reproduction and extension** of the original paper. It contributes an
 operational, black-box estimator of human contribution, validates it against a
 white-box information-theoretic reference, reproduces the effect across
-generators, and stress-tests it under four ablations. This repository is
-released anonymously for review.
+generators, and stress-tests it under four ablations. Local paths, usernames,
+and credentials have been scrubbed from the code and configuration.
 
 ---
 
